@@ -27,7 +27,7 @@
 
 ## Портфоліо та контакти
 
-- [Професійне портфоліо — українською та англійською](https://serhii-proskuriakov.dearsnail30.chatgpt.site)
+- [Професійне портфоліо — українською та англійською](https://serg340.github.io/)
 - [LinkedIn](https://linkedin.com/in/serhii-proskuriakov/)
 - [Електронна пошта](mailto:sergeyprosk@gmail.com)
 
