@@ -1,32 +1,34 @@
-# Serhii Proskuriakov
+# Сергій Проскуряков | Serhii Proskuriakov
 
 **Junior DevOps Engineer | Linux System Administrator | IT Support**
 
-Based in Ukraine · Open to remote opportunities
+Україна · Відкритий до віддаленої роботи
 
-I am a graduate of STEP Computer Academy (Networks and Cybersecurity, 2023–2026). My practical experience comes from academic projects, team projects and personal infrastructure automation. I focus on Linux administration, reliable deployments, monitoring and repeatable operations.
+Випускник STEP Computer Academy за напрямом «Мережі і кібербезпека» (2023–2026). Маю близько 6 місяців практичного досвіду роботи над дипломним DevOps-проєктом у межах навчання. Комерційного досвіду в IT поки не маю. Шукаю першу професійну позицію та продовжую розвивати технічні навички.
 
-## Featured projects
+## Практичні проєкти
 
-| Project | Focus |
+| Проєкт | Технології та завдання |
 | --- | --- |
-| [STO Service Desk — DevOps Infrastructure](https://github.com/serg340/sto-service-desk-infra) | Docker Compose, self-hosted GitLab CI/CD, Container Registry, staging and production deployments, Nginx and HTTPS |
-| [DevOps Monitoring Stack](https://github.com/serg340/devops-monitoring-stack) | Prometheus, Grafana, Loki, Promtail, exporters, GitHub Actions and backup/restore testing |
-| Document Workflow Automation | Personal AI-assisted technical project: PowerShell, SQLite, Google Drive and Gmail integration, SHA-256 integrity checks, scheduled synchronization and tested recovery. Private source data is not published. |
+| [STO Service Desk — DevOps Infrastructure](https://github.com/serg340/sto-service-desk-infra) | Дипломний проєкт: Docker Compose, GitLab CI/CD, Container Registry, середовища staging і production, Nginx, HTTPS |
+| [DevOps Monitoring Stack](https://github.com/serg340/devops-monitoring-stack) | Командний дипломний проєкт: Prometheus, Grafana, Loki, Promtail, експортери, GitHub Actions, перевірка резервування та відновлення |
+| Автоматизація документообігу | Особистий технічний проєкт із використанням AI-інструментів: PowerShell, SQLite, Google Drive, Gmail, контроль цілісності SHA-256, синхронізація за розкладом і перевірка відновлення. Вихідні конфіденційні дані не опубліковано. |
 
-## Technical skills
+## Технічні навички
+
+Технології, з якими працював або знайомився під час навчання та практичних проєктів:
 
 - **Linux:** Ubuntu Server, Debian, Bash, SSH
-- **Containers and CI/CD:** Docker, Docker Compose, GitLab CI/CD, GitHub Actions, Git
-- **Networking:** TCP/IP, DNS, DHCP, VLAN, Nginx, HTTPS
-- **Observability:** Prometheus, Grafana, Loki, Promtail, Node Exporter, cAdvisor
-- **Automation and data:** PowerShell, basic Python, SQL, SQLite
-- **Cloud and systems:** AWS EC2 and S3 (fundamentals), Windows Server, Active Directory
+- **Контейнеризація та CI/CD:** Docker, Docker Compose, GitLab CI/CD, GitHub Actions, Git
+- **Мережі:** TCP/IP, DNS, DHCP, VLAN, Nginx, HTTPS
+- **Моніторинг і логування:** Prometheus, Grafana, Loki, Promtail, Node Exporter, cAdvisor
+- **Автоматизація та дані:** PowerShell, Python (базовий рівень), SQL, SQLite
+- **Хмарні технології та адміністрування:** AWS EC2 і S3 (базовий рівень), Windows Server, Active Directory
 
-## Portfolio and contact
+## Портфоліо та контакти
 
-- [Professional portfolio — English and Ukrainian](https://serhii-proskuriakov.dearsnail30.chatgpt.site)
+- [Професійне портфоліо — українською та англійською](https://serhii-proskuriakov.dearsnail30.chatgpt.site)
 - [LinkedIn](https://linkedin.com/in/serhii-proskuriakov/)
-- [Email](mailto:sergeyprosk@gmail.com)
+- [Електронна пошта](mailto:sergeyprosk@gmail.com)
 
-Open to junior DevOps, Linux system administration and IT support roles.
+Розглядаю початкові позиції у DevOps, системному адмініструванні Linux та технічній підтримці.
